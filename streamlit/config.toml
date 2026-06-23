@@ -1,0 +1,16 @@
+[theme]
+# Palette Deep Blue Sea
+primaryColor = "#134074"  # Bleu primaire
+backgroundColor = "#EEF4ED"  # Fond clair
+secondaryBackgroundColor = "#8DA9C4"  # Bleu accent
+textColor = "#0B2545"  # Texte foncé
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+enableCORS = false
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
